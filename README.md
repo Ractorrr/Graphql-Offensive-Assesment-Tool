@@ -1,4 +1,4 @@
-# GOAT 🐐 — GraphQL Offensive/Assessment Tool
+# GOAT 🐐 - GraphQL Offensive/Assessment Tool
 
 **GOAT (GraphQL Assessor Tool)** is an open-source utility for analyzing and securing GraphQL APIs.  
 It aims to detect misconfigurations, security risks, and performance issues in GraphQL endpoints — with an extensible design inspired by the OWASP GraphQL Security guidelines.
